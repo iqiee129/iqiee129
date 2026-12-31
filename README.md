@@ -2,7 +2,7 @@
 
 **Building practical software, automation and AI-assisted applications.**
 
-I'm a Netcentric Computing student at Universiti Teknologi MARA (UiTM), Malaysia. I enjoy turning everyday problems into working systems, from mobile applications to business process automation.
+I'm a Netcentric Computing student at Universiti Teknologi MARA (UiTM), Malaysia with current CGPA of 3.83. I enjoy turning everyday problems into working systems, from mobile applications to business process automation.
 
 **Open to industrial training starting March 2027** · Software development · Digital transformation · Enterprise applications
 
